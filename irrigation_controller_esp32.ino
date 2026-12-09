@@ -58,11 +58,11 @@
 // ==================== Configuracao ====================
 
 // --- Rede e backend HTTP ---
-#define WIFI_SSID "VELIKA"
-#define WIFI_PASSWORD "velika102025"
-#define API_BASE_URL "https://smart-irrigation-api-bhii.onrender.com"
-#define DEVICE_ID "esp32-01"
-#define DEVICE_API_KEY "7ff55c9e48613340780b303a4b717cf756613d1902068b74f033acc037d30937" // = DEVICE_API_KEY no .env do backend
+#define WIFI_SSID ""
+#define WIFI_PASSWORD ""
+#define API_BASE_URL ""
+#define DEVICE_ID ""
+#define DEVICE_API_KEY "" // = DEVICE_API_KEY no .env do backend
 
 // --- Pinos de hardware ---
 #define RELAY_GPIO_PIN 26
